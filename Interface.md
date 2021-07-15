@@ -11,4 +11,8 @@
 ### Para una interfaz de nivel superior, acceso es public o no se usa. Cuando no se incluye ningún modificador de acceso, los resultados de acceso predeterminados y la interfaz solo están disponibles para otros miembros de su paquete. Si se declara como public, la interfaz puede ser utilizada por cualquier otro código. (Cuando una interfaz se declara public,, debe estar en un archivo del mismo nombre.) nombre es el nombre de la interfaz y puede ser cualquier identificador válido.
 ### Las variables declaradas en una interfaz no son variables de instancia. En cambio, son implícitamente public, final, y static, y deben inicializarse. Por lo tanto, son esencialmente constantes.
 ### Aquí hay un ejemplo de una definición de interfaz. Especifica la interfaz a una clase que genera una serie de números.
+![](https://github.com/ProgOrientadaObjetos-P-AA2021/consulta-2bim-JAOC1930/blob/main/WhatsApp%20Image%202021-07-15%20at%202.29.46%20PM.jpeg)
+
+## **Implementación de interfaces**
+### Una vez que se ha definido una interfaz, una o más clases pueden implementar esa interfaz. Para implementar una interfaz, incluya la cláusula  en una definición de clase y luego cree los métodos requeridos por la interfaz. La forma general de una clase que incluye la cláusula de implements se ve así:
 
