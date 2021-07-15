@@ -19,4 +19,11 @@
 
 ### Para implementar más de una interfaz, las interfaces se separan con una coma.
 
+# Principio de segregación de la interfaz
+### Este principio establece que los clientes no deberían verse forzados a depender de interfaces que no usan.
+
+### Dicho de otra manera, cuando un cliente depende de una clase que implementa una interfaz cuya funcionalidad este cliente no usa, pero que otros clientes sí usan, este cliente estará siendo afectado por los cambios que fuercen otros clientes en dicha interfaz.
+
+### Imaginemos que queremos definir las clases necesarias para albergar algunos tipos de aves. Por ejemplo, tendríamos loros, tucanes y halcones:
+
 
