@@ -6,3 +6,9 @@
 ### JDK 8 agregó una función a interface que hizo un cambio significativo en sus capacidades. Antes de JDK 8, una interfaz no podía definir ninguna implementación de ningún tipo. Por lo tanto, antes de JDK 8, una interfaz podría definir solo el qué, pero no el cómo, como se acaba de describir. JDK 8 cambió esto.
 ### Hoy, es posible agregar una implementación predeterminada a un método de interfaz. Además, ahora se admiten los métodos de interfaz estática y, a partir de JDK 9, una interfaz también puede incluir métodos privados. Por lo tanto, ahora es posible que la interfaz especifique algún comportamiento.
 ### Aquí hay una forma general simplificada de una interfaz tradicional:
+![](https://github.com/ProgOrientadaObjetos-P-AA2021/consulta-2bim-JAOC1930/blob/main/WhatsApp%20Image%202021-07-15%20at%202.21.04%20PM.jpeg)
+
+### Para una interfaz de nivel superior, acceso es public o no se usa. Cuando no se incluye ningún modificador de acceso, los resultados de acceso predeterminados y la interfaz solo están disponibles para otros miembros de su paquete. Si se declara como public, la interfaz puede ser utilizada por cualquier otro código. (Cuando una interfaz se declara public,, debe estar en un archivo del mismo nombre.) nombre es el nombre de la interfaz y puede ser cualquier identificador válido.
+### Las variables declaradas en una interfaz no son variables de instancia. En cambio, son implícitamente public, final, y static, y deben inicializarse. Por lo tanto, son esencialmente constantes.
+### Aquí hay un ejemplo de una definición de interfaz. Especifica la interfaz a una clase que genera una serie de números.
+
