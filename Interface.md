@@ -26,4 +26,7 @@
 
 ### Imaginemos que queremos definir las clases necesarias para albergar algunos tipos de aves. Por ejemplo, tendríamos loros, tucanes y halcones:
 
+![](https://github.com/ProgOrientadaObjetos-P-AA2021/consulta-2bim-JAOC1930/blob/main/WhatsApp%20Image%202021-07-15%20at%202.45.16%20PM.jpeg)
+
+### Hasta aquí todo bien. Pero ahora imaginemos que queremos añadir a los pingüinos. Estos son aves, pero además tienen la habilidad de nadar. Podríamos hacer esto:
 
