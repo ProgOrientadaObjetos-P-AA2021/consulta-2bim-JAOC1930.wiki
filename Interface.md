@@ -36,3 +36,7 @@
 
 ### Lo más correcto sería segregar más las interfaces, tanto como sea necesario. En este caso podríamos hacer lo siguiente:
 
+![](https://github.com/ProgOrientadaObjetos-P-AA2021/consulta-2bim-JAOC1930/blob/main/WhatsApp%20Image%202021-07-15%20at%202.48.48%20PM.jpeg)
+
+### Así, cada clase implementa las interfaces de la que realmente necesita implementar sus métodos. A la hora de añadir nuevas funcionalidades, esto nos ahorrará bastante tiempo, y además, cumplimos con el primer principio.
+
